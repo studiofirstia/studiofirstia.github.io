@@ -12,7 +12,7 @@
 <p>소리·진동·언어 같은 설정, 맞춤 광고와 이용 분석 동의 여부, 광고 제거 구매 여부, 그리고 앱을 닫았다가 다시 열 때 이어서 할 수 있도록 <strong>진행 중인 한 판의 카드 배치</strong>와 <strong>성공한 판의 기록(시각, 점수, 운세)</strong>은 이용자의 기기에 저장됩니다. 이 중 아래 1-1에 적은 정보는 이용자의 구글 계정에도 저장될 수 있습니다. 앱을 삭제하면 기기에 저장된 정보는 함께 삭제됩니다.</p>
 <h2>1-1. 구글 계정 저장 (Google Play 게임즈)</h2>
 <p>앱이 Google Play 게임즈 서비스에 자동으로 로그인되면, <strong>진행 중인 한 판의 카드 배치, 남은 되돌리기 횟수, 성공한 판의 기록(시각, 점수, 운세), 광고 없이 시작하거나 재도전한 날짜와 횟수, 처음 설명을 봤는지 여부, 저장한 시각</strong>을 이용자 구글 계정의 "저장된 게임"에 보관합니다. 앱을 다시 설치하거나 기기를 바꿔도 같은 판을 이어서 하고 기록을 볼 수 있게 하기 위해서입니다. 이름·이메일 같은 정보는 따로 저장하지 않으며, 개발자는 이 데이터를 볼 수 없고 Google이 Google 개인정보처리방침에 따라 처리합니다. 로그인하지 않아도 게임은 그대로 할 수 있습니다(이때는 기기에만 저장됩니다).</p>
-<p>iPhone 버전은 Google Play 게임즈를 쓰지 않고, 위와 같은 정보를 이용자의 iCloud에 저장합니다. 이 데이터는 Apple이 Apple 개인정보처리방침에 따라 보관하며, 개발자의 서버로 보내지 않고 개발자는 볼 수 없습니다. iCloud를 쓰지 않아도 게임은 그대로 할 수 있습니다(이때는 기기에만 저장됩니다).</p>
+<p>iPhone 버전은 Google Play 게임즈를 쓰지 않고, 위와 같은 정보와 광고 제거 구매 여부를 이용자의 iCloud에 저장합니다. 이 데이터는 Apple이 Apple 개인정보처리방침에 따라 보관하며, 개발자의 서버로 보내지 않고 개발자는 볼 수 없습니다. iCloud를 쓰지 않아도 게임은 그대로 할 수 있습니다(이때는 기기에만 저장됩니다).</p>
 <h2>2. 광고</h2>
 <p>앱은 무료로 즐길 수 있도록 광고(화면 위 배너, 전면 광고, 이용자가 고를 때만 보는 보상형 광고)를 보여 줍니다. 이를 위해 제3자 광고 SDK(Unity LevelPlay 및 연결된 광고 네트워크, Unity Ads 등)를 사용하며, 이 과정에서 광고 식별자, 기기 정보(기기 모델, OS 버전), IP 주소로 추정한 대략적인 위치, 광고를 보고 누른 기록 등이 광고 제공자에게 수집될 수 있습니다. 개발자는 이 정보를 받거나 보관하지 않습니다.</p>
 <p>기기 설정에서 광고 ID를 재설정·삭제하거나 맞춤 광고를 끌 수 있습니다. 유럽경제지역·영국·스위스에서는 처음 실행할 때 맞춤 광고 동의 여부를 묻고(허용하지 않아도 게임은 그대로 이용할 수 있습니다), 게임 옵션의 "맞춤 광고"에서 언제든 바꿀 수 있습니다.</p>
@@ -50,7 +50,7 @@
 <p>Settings (sound, vibration, language), your personalized-ads and analytics choices, whether you bought ad removal, and <strong>the card layout of the game in progress</strong> (so you can continue after closing the App) and <strong>your records of games won (time, score and fortune)</strong> are stored on your device. The items listed in 1-1 may also be saved to your Google account. Uninstalling the App removes the data stored on your device.</p>
 <h2>1-1. Saving to your Google account (Google Play Games)</h2>
 <p>When the App is signed in to Google Play Games services, it keeps <strong>the card layout of the game in progress, your remaining undos, your records of games won (time, score and fortune), the dates and number of your ad-free games and retries, whether you have seen the tutorial, and the time it was saved</strong> in "Saved games" of your Google account, so you can continue the same game and keep your records after reinstalling or changing devices. No name or email is stored, we cannot see this data, and Google handles it under the Google Privacy Policy. You can play without signing in (the data then stays only on your device).</p>
-<p>The iPhone version does not use Google Play Games and saves the same information to your iCloud instead. This data is kept by Apple under the Apple Privacy Policy; it is not sent to our servers and we cannot see it. You can play without iCloud (the data then stays only on your device).</p>
+<p>The iPhone version does not use Google Play Games and saves the same information, plus whether you bought ad removal, to your iCloud instead. This data is kept by Apple under the Apple Privacy Policy; it is not sent to our servers and we cannot see it. You can play without iCloud (the data then stays only on your device).</p>
 <h2>2. Advertising</h2>
 <p>The App shows ads so it can stay free (a banner at the top of the screen, interstitial ads, and rewarded ads that you choose to watch). It uses third-party advertising SDKs (Unity LevelPlay and connected ad networks such as Unity Ads), which may collect your advertising ID, device information (device model, OS version), approximate location inferred from your IP address, and ad views and clicks. We do not receive or keep this information.</p>
 <p>You can reset or delete your advertising ID or opt out of personalized ads in your device settings. In the EEA, the UK and Switzerland, the App asks for your consent to personalized ads on first launch (you can play normally even if you decline), and you can change it at any time under "Personalized ads" in the game's options.</p>
@@ -88,7 +88,7 @@
 <p>設定（効果音・振動・言語）、パーソナライズ広告と利用分析の選択、広告削除の購入有無、<strong>進行中のゲームの札の並び</strong>（アプリを閉じても続きから遊べるように）、<strong>成功したゲームの記録（日時・点数・運勢）</strong>を端末に保存します。このうち1-1に記載した情報は、Googleアカウントにも保存されることがあります。アプリを削除すると端末に保存された情報も消えます。</p>
 <h2>1-1. Googleアカウントへの保存（Google Play ゲームズ）</h2>
 <p>本アプリが Google Play ゲームズ サービスにログインしている場合、再インストールや機種変更の後も同じゲームを続け、記録を確認できるよう、<strong>進行中のゲームの札の並び、残りの「戻す」回数、成功したゲームの記録（日時・点数・運勢）、広告なしで開始またはやり直した日付と回数、最初の説明を見たかどうか、保存時刻</strong>をGoogleアカウントの「保存したゲーム」に保存します。氏名やメールアドレスは保存せず、当方はこのデータを見ることができません。データはGoogleのプライバシーポリシーに従って管理されます。ログインしなくても遊べます（その場合データは端末にのみ残ります）。</p>
-<p>iPhone版は Google Play ゲームズを使用せず、上記と同じ情報を利用者の iCloud に保存します。このデータは Apple がプライバシーポリシーに従って保管し、当方のサーバーには送信されず、当方は見ることができません。iCloud を使わなくても遊べます（その場合データは端末にのみ残ります）。</p>
+<p>iPhone版は Google Play ゲームズを使用せず、上記と同じ情報と広告削除の購入有無を利用者の iCloud に保存します。このデータは Apple がプライバシーポリシーに従って保管し、当方のサーバーには送信されず、当方は見ることができません。iCloud を使わなくても遊べます（その場合データは端末にのみ残ります）。</p>
 <h2>2. 広告</h2>
 <p>本アプリは無料で遊べるよう広告（画面上部のバナー、インタースティシャル広告、利用者が選んだときだけ見るリワード広告）を表示します。第三者の広告SDK（Unity LevelPlay と Unity Ads などの連携広告ネットワーク）を使用しており、広告ID、端末情報（機種、OSバージョン）、IPアドレスから推定されるおおよその位置、広告の表示・クリックが収集される場合があります。当方はこれらの情報を受け取ったり保管したりしません。</p>
 <p>端末の設定で広告IDのリセット・削除やパーソナライズ広告の停止ができます。EEA・英国・スイスでは初回起動時にパーソナライズ広告への同意を確認し（拒否しても通常どおり遊べます）、ゲームのオプション「パーソナライズ広告」でいつでも変更できます。</p>
@@ -127,7 +127,7 @@
 <p>設定（音效、震動、語言）、個人化廣告與使用分析的選擇、是否已購買移除廣告，以及<strong>進行中牌局的牌面排列</strong>（關閉應用程式後仍可繼續）與<strong>成功牌局的紀錄（時間、分數、運勢）</strong>會儲存在裝置上。其中 1-1 所列的資料也可能儲存到 Google 帳戶。刪除應用程式後，裝置上的資料也會一併刪除。</p>
 <h2>1-1. 儲存到 Google 帳戶（Google Play 遊戲）</h2>
 <p>本應用程式登入 Google Play 遊戲服務時，為了在重新安裝或更換裝置後繼續同一局並查看紀錄，會將<strong>進行中牌局的牌面排列、剩餘復原次數、成功牌局的紀錄（時間、分數、運勢）、免廣告開始或重來的日期與次數、是否已看過新手說明，以及儲存時間</strong>保存在 Google 帳戶的「遊戲存檔」中。不會儲存姓名或電子郵件，我們也無法查看這些資料，資料由 Google 依其隱私權政策管理。不登入也可以遊玩（此時資料只留在裝置上）。</p>
-<p>iPhone 版不使用 Google Play 遊戲，而是將上述相同的資料儲存到使用者的 iCloud。這些資料由 Apple 依其隱私權政策保管，不會傳送到我們的伺服器，我們也無法查看。不使用 iCloud 也可以遊玩（此時資料只留在裝置上）。</p>
+<p>iPhone 版不使用 Google Play 遊戲，而是將上述相同的資料以及是否已購買移除廣告儲存到使用者的 iCloud。這些資料由 Apple 依其隱私權政策保管，不會傳送到我們的伺服器，我們也無法查看。不使用 iCloud 也可以遊玩（此時資料只留在裝置上）。</p>
 <h2>2. 廣告</h2>
 <p>本應用程式為了免費提供而顯示廣告（畫面上方的橫幅、插頁廣告，以及使用者自行選擇觀看的獎勵廣告）。本應用程式使用第三方廣告 SDK（Unity LevelPlay 及 Unity Ads 等串接的廣告聯播網），可能會蒐集廣告 ID、裝置資訊（機型、作業系統版本）、由 IP 位址推估的大略位置，以及廣告的曝光與點擊。我們不會接收或保存這些資料。</p>
 <p>你可以在裝置設定中重設或刪除廣告 ID，或停用個人化廣告。在歐洲經濟區、英國與瑞士，首次啟動時會詢問你是否同意個人化廣告（拒絕也能正常遊玩），之後可隨時在遊戲選項的「個人化廣告」中變更。</p>
@@ -166,7 +166,7 @@
 <p>设置（音效、振动、语言）、个性化广告和使用分析的选择、是否已购买移除广告，以及<strong>进行中牌局的牌面排列</strong>（关闭应用后仍可继续）和<strong>成功牌局的记录（时间、分数、运势）</strong>会保存在设备上。其中 1-1 所列的信息也可能保存到 Google 账户。删除应用后，设备上的信息也会一并删除。</p>
 <h2>1-1. 保存到 Google 账户（Google Play 游戏）</h2>
 <p>本应用登录 Google Play 游戏服务时，为了在重新安装或更换设备后继续同一局并查看记录，会把<strong>进行中牌局的牌面排列、剩余撤销次数、成功牌局的记录（时间、分数、运势）、免广告开始或重来的日期和次数、是否看过新手说明，以及保存时间</strong>保存在 Google 账户的“游戏存档”中。不会保存姓名或邮箱，我们也无法查看这些数据，数据由 Google 按其隐私政策管理。不登录也可以游玩（此时数据只保留在设备上）。</p>
-<p>iPhone 版不使用 Google Play 游戏，而是把上述相同的信息保存到用户的 iCloud。这些数据由 Apple 按其隐私政策保管，不会发送到我们的服务器，我们也无法查看。不使用 iCloud 也可以游玩（此时数据只保留在设备上）。</p>
+<p>iPhone 版不使用 Google Play 游戏，而是把上述相同的信息以及是否已购买移除广告保存到用户的 iCloud。这些数据由 Apple 按其隐私政策保管，不会发送到我们的服务器，我们也无法查看。不使用 iCloud 也可以游玩（此时数据只保留在设备上）。</p>
 <h2>2. 广告</h2>
 <p>本应用为了免费提供而显示广告（屏幕上方的横幅、插屏广告，以及用户自行选择观看的激励广告）。本应用使用第三方广告 SDK（Unity LevelPlay 以及 Unity Ads 等接入的广告网络），可能收集广告 ID、设备信息（机型、系统版本）、根据 IP 地址推断的大致位置，以及广告展示和点击。我们不会接收或保存这些信息。</p>
 <p>你可以在设备设置中重置或删除广告 ID，或关闭个性化广告。在欧洲经济区、英国和瑞士，首次启动时会征求你对个性化广告的同意（拒绝也能正常游玩），之后可随时在游戏选项的“个性化广告”中更改。</p>
